@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+body {
+    padding: 0px min(15vw, 200px);
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.content {
+    flex-grow: 2;
+    background-color: red;
+}
+
+.logo {
+    flex-grow: 1; 
+    background-image: url("../images/background.jpg");
+    background-size: 100% 100%;
+    position: relative;
+}
