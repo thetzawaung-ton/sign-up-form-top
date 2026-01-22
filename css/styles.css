@@ -17,6 +17,7 @@
 
 body {
     padding: 0px min(15vw, 200px);
+    width: 100vw;
 }
 
 .container {
@@ -85,8 +86,31 @@ body {
 .content-form {
     height: 30vh;
     background-color: rgb(250, 250, 250);
+    padding: 1rem;
+}
+
+.content-form h1 {
+    text-align: left;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.content-form form {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 3rem;
+    row-gap: 1rem;
 }
 
 .content-button {
     height: 35vh;
+}
+
+.content-form p {
+    font-size: 0.5rem;
+    text-align: left;
+}
+
+.content-form input {
+    display: block;
 }
