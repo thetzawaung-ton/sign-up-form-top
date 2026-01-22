@@ -1,7 +1,17 @@
+@font-face {
+    font-family: "odin-logo";
+    src: 
+        url("../fonts/metamorphous-regular-webfont.woff") format("woff"),
+        url("../fonts/metamorphous-regular-webfont.woff2") format("woff2");
+    font-weight: bold;
+    font-style: normal;
+}
+
 * {
     margin: 0;
     padding: 0;
     text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -44,6 +54,7 @@ body {
 .odin-text {
     font-size: 2.5rem;
     color: white;
+    font-family: "odin-logo", sans-serif;
 }
 
 .footer, .footer a {
