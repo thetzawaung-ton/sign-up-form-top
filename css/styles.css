@@ -14,13 +14,47 @@ body {
 }
 
 .content {
-    flex-grow: 2;
+    width: 65%;
     background-color: red;
 }
 
 .logo {
-    flex-grow: 1; 
+    width: 35%; 
     background-image: url("../images/background.jpg");
     background-size: 100% 100%;
     position: relative;
+}
+
+.odin-logo {
+    height: 15%;
+    background-color: cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: absolute;
+    top: 25%;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.odin-logo img {
+    height: 100%;
+}
+
+.odin-text {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.footer, .footer a {
+    color: white;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 1%;
+    width: 100%;
+    font-size: 0.6rem;
 }
