@@ -112,11 +112,13 @@ body {
 .content-form input {
     display: block;
     border-radius: 5px;
+    border: 1px solid grey;
 }
 
 .content-form input:focus {
+    outline: none;
     border: 0.1rem solid blue;
-    box-shadow: 0.1rem 0.1rem grey;
+    box-shadow: 0 0 0.3rem grey;
 }
 
 input[type="password"]:invalid {
