@@ -101,7 +101,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     column-gap: 3rem;
-    row-gap: 1rem;
+    row-gap: 0.8rem;
 }
 
 .content-form p {
@@ -112,16 +112,15 @@ body {
 .content-form input {
     display: block;
     border-radius: 5px;
-    border: 1px solid grey;
 }
 
 .content-form input:focus {
-    border: 1px solid blue;
-    box-shadow: 0px 3px 2px grey;
+    border: 0.1rem solid blue;
+    box-shadow: 0.1rem 0.1rem grey;
 }
 
 input[type="password"]:invalid {
-    border: 1px solid red;
+    border: 0.1rem solid red;
 }
 
 .content-button {
